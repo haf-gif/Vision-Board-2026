@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vision 2026 | Professional Developer Portfolio</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --soft-bg: #efede8;
+            --accent-dark: #2d2d2d;
+            --glass-white: rgba(255, 255, 255, 0.85);
+        }
+
+        body { 
+            background-color: var(--soft-bg); 
+            font-family: 'Montserrat', sans-serif;
+            padding: 80px 0;
+            color: var(--accent-dark);
+            line-height: 1.6;
+        }
+
+        .section-title {
+            font-weight: 300;
+            letter-spacing: 12px;
+            text-transform: uppercase;
+            margin-bottom: 60px;
+            text-align: center;
+        }
+
+        .section-title::after {
+            content: "";
+            display: block;
+            width: 60px;
+            height: 2px;
+            background: var(--accent-dark);
+            margin: 25px auto;
+        }
+
+        /* Professional Card Architecture */
+        .vision-card {
+            border: none !important;
+            border-radius: 35px;
+            background: var(--glass-white);
+            backdrop-filter: blur(15px); /* Premium Glass Effect */
+            transition: all 0.5s cubic-bezier(0.165, 0.84, 0.44, 1);
+            height: 100%;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+        }
+
+        .vision-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 30px 60px rgba(0,0,0,0.12) !important;
+            background: rgba(255, 255, 255, 1);
+        }
+
+        /* Image Container for Hover Animation */
+        .img-container {
+            overflow: hidden;
+            height: 260px;
+        }
+
+        .card-img-top {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 1.2s ease;
+        }
+
+        .vision-card:hover .card-img-top {
+            transform: scale(1.1); /* Subtle zoom effect */
+        }
+
+        .card-body {
+            padding: 40px !important;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            min-height: 280px;
+        }
+
+        .goal-category {
+            font-size: 10px;
+            font-weight: 600;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: #a0a0a0;
+            margin-bottom: 12px;
+        }
+
+        .card-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .card-text {
+            color: #666;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+
+        /* Custom Action Button */
+        .btn-action {
+            border: 1px solid var(--accent-dark);
+            background: transparent;
+            color: var(--accent-dark);
+            border-radius: 50px;
+            padding: 14px;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            transition: 0.4s;
+            margin-top: auto;
+        }
+
+        .btn-action:hover {
+            background: var(--accent-dark);
+            color: #fff;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+        }
+
+        /* Layout Alignment */
+        .row { display: flex; align-items: stretch; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1 class="section-title">Vision Board 2026</h1>
+
+    <div class="row g-5">
+        
+        <div class="col-md-4">
+            <div class="card vision-card shadow-sm">
+                <div class="img-container">
+                    <img src="https://media.istockphoto.com/id/2237525197/photo/new-year-2026-concept-the-beginning-of-success-the-text-2026-written-on-the-asphalt-road-and.jpg?s=2048x2048&w=is&k=20&c=gv24HVmMyQy0ZRqcwTX1ou4sv2HEh1NO-7b4yN8PeC4=" class="card-img-top" alt="2026 Success">
+                </div>
+                <div class="card-body">
+                    <div>
+                        <p class="goal-category">Mindset & Discipline</p>
+                        <h4 class="card-title">Healthy Lifestyle</h4>
+                        <p class="card-text">Dedicated to maintaining a balanced routine and mental clarity to achieve my 2026 professional milestones with peak performance.</p>
+                    </div>
+                    <button class="btn btn-action">VIEW STRATEGY</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card vision-card shadow-sm">
+                <div class="img-container">
+                    <img src="https://plus.unsplash.com/premium_photo-1683121718643-fb18d2668d53?q=80&w=1332&auto=format&fit=crop" class="card-img-top" alt="AI Research">
+                </div>
+                <div class="card-body">
+                    <div>
+                        <p class="goal-category">Core Development</p>
+                        <h4 class="card-title">Mastering AI</h4>
+                        <p class="card-text">Integrating advanced AI models and automation into modern web workflows to build intelligent, scalable applications.</p>
+                    </div>
+                    <button class="btn btn-action">VIEW TECH STACK</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card vision-card shadow-sm">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1578894381163-e72c17f2d45f?q=80&w=1206&auto=format&fit=crop" class="card-img-top" alt="World Travel">
+                </div>
+                <div class="card-body">
+                    <div>
+                        <p class="goal-category">Experience & Diversity</p>
+                        <h4 class="card-title">Global Exploration</h4>
+                        <p class="card-text">Gaining global exposure to bring multicultural perspectives into my design process and expand my creative horizons.</p>
+                    </div>
+                    <button class="btn btn-action">VIEW JOURNEY</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
